@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Off_no_Simple project</title>
+    <style>
+        body{
+            text-align: center;
+            background-color: black;
+        }
+        img{
+            width: 300px;
+            height: 400px;
+            display: flex;
+            margin: 10% auto auto auto;
+
+        }
+        button{
+            width: 100px;
+            height: 50px;
+            font-size: 20px;
+            margin: 80px 20px 20px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            opacity: 0.8;
+            width: 102px;
+            height: 52px;
+        }
+        button#On_lamp{
+            background-color: green;
+            color: white;
+            border: none;
+        }
+        button#off_lamp{
+            background-color: red;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body id="bd">
+    <img src="OFF.jpg">
+    <button id="On_lamp" onclick="on_lamp()">ON</button>
+    <button id="off_lamp" onclick="off_lamp()">OFF</button>
+    <script>
+        let on_lamp = document.getElementById("On_lamp");
+        let off_lamp = document.getElementById("off_lamp");
+        const bd1 = document.getElementById("bd");
+        let lamp=false;
+        if(lamp==false){
+            on_lamp.onclick = function(){
+            bd1.style.backgroundColor = "white";
+            document.querySelector("img").src = "ONN.jpg";
+            lamp=true;
+        }
+        }
+        off_lamp.onclick = function(){
+            document.querySelector("img").src = "OFF.jpg";
+            bd1.style.backgroundColor = "black";
+        }
+    </script>
+</body>
+</html>

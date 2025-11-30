@@ -13,7 +13,7 @@
             width: 300px;
             height: 400px;
             display: flex;
-            margin: 10% auto auto auto;
+            margin: 5% auto auto auto;
 
         }
         button{
@@ -49,18 +49,24 @@
         let on_lamp = document.getElementById("On_lamp");
         let off_lamp = document.getElementById("off_lamp");
         const bd1 = document.getElementById("bd");
+        const img = document.querySelector("img");
         let lamp=false;
         if(lamp==false){
             on_lamp.onclick = function(){
+            img.style.width="500px";
+            img.style.height="500px";
             bd1.style.backgroundColor = "white";
             document.querySelector("img").src = "ONN.jpg";
             lamp=true;
         }
         }
-        off_lamp.onclick = function(){
-            document.querySelector("img").src = "OFF.jpg";
+            off_lamp.onclick = function(){
             bd1.style.backgroundColor = "black";
-        }
+            document.querySelector("img").src = "OFF.jpg";
+            img.style.width="300px";
+            img.style.height="400px";
+            lamp=false;
+            }
     </script>
 </body>
 </html>
